@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Akash Raut</title>
-<meta name="claude:search" content="Personal portfolio website of Akash Raut, a data engineer and analyst. Visitors browse capabilities in a card carousel, read work experience, filter project folders and open each for details, find contact links and download a resume. Frosted glass cards over a looping video of a person with a laptop on a cliff above sunset clouds. Also a resume site or CV page.">
+<meta name="claude:search" content="Personal portfolio website of Akash Raut, a data, business and finance analyst. Visitors read work experience, an introduction and hobbies, filter project folders and open each for details, find contact links and download a resume. Frosted glass cards over a looping video of a person with a laptop on a cliff above sunset clouds. Also a resume site or CV page.">
 <meta property="og:title" content="Akash Raut">
-<meta property="og:description" content="Data engineer and analyst in Vancouver. Azure pipelines, Power BI, automation and statistics.">
+<meta property="og:description" content="Data, business and finance analyst with experience in banking, healthcare, climate and quantum computing. SQL, Python, Power BI, Azure and AI.">
 <meta property="og:url" content="https://asraut29.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://asraut29.github.io/sky.jpg">
 <link rel="canonical" href="https://asraut29.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23B8420F'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='600' fill='white' text-anchor='middle'%3EAR%3C/text%3E%3C/svg%3E">
-<meta name="description" content="Akash Raut — data engineer and analyst in Vancouver. Azure pipelines, Power BI, automation and statistics.">
+<meta name="description" content="Akash Raut is a data, business and finance analyst with experience in banking, healthcare, climate and quantum computing. SQL, Python, Power BI, Azure and AI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -174,42 +174,6 @@ section{scroll-margin-top:90px}
 .eyebrow{color:var(--accent);display:block;margin-bottom:12px}
 .sec-head h2{color:#FFFFFF;text-shadow:0 2px 28px rgba(120,48,10,.3);font:600 clamp(34px,5vw,60px)/1.02 "Geist","Instrument Sans",system-ui,sans-serif;letter-spacing:-.04em}
 .sec-head p{max-width:40ch;color:var(--ink-2)}
-
-/* ---------- Coverflow ---------- */
-.flow-ctrl{display:flex;align-items:center;gap:10px}
-.round{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--ink);border:1px solid var(--glass-border)}
-.round svg{width:18px;height:18px}
-.stage{position:relative;height:470px;perspective:1600px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
-.stage.dragging{cursor:grabbing}
-.cap{
-  position:absolute;left:50%;top:10px;width:310px;height:430px;padding:22px;
-  display:flex;flex-direction:column;gap:14px;
-  transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .5s ease,filter .5s ease;
-  transform-style:preserve-3d;
-}
-.stage.dragging .cap{transition:none}
-.cap:not(.active){filter:saturate(.7)}
-.cap-top{display:flex;justify-content:space-between;color:var(--ink-3)}
-.glyph{
-  flex:1;display:grid;place-items:center;border-radius:18px;overflow:hidden;position:relative;
-  background:linear-gradient(145deg,var(--h1),var(--h2));
-}
-.glyph::before{content:"";position:absolute;inset:0;
-  background-image:linear-gradient(rgba(255,255,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.14) 1px,transparent 1px);
-  background-size:22px 22px;mask-image:radial-gradient(circle at 50% 50%,#000 30%,transparent 80%)}
-.glyph{filter:saturate(.85)}
-.glyph span{position:relative;font:600 clamp(58px,6vw,82px)/1 "Geist","Instrument Sans",system-ui,sans-serif;letter-spacing:-.06em;color:#fff;
-  text-shadow:0 10px 40px rgba(0,0,0,.25)}
-.cap h3{font:600 20px/1.15 "Geist","Instrument Sans",system-ui,sans-serif;letter-spacing:-.03em}
-.cap .line{font-size:14px;color:var(--ink-2);line-height:1.45}
-.proof{display:flex;justify-content:space-between;gap:8px;padding-top:12px;border-top:1px solid var(--line);font-size:13px}
-.proof b{font-weight:600}
-.proof .mono{color:var(--ink-3);white-space:nowrap}
-.flow-foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;color:var(--ink-3);gap:12px;flex-wrap:wrap}
-.dots{display:flex;gap:6px}
-.dots button{width:8px;height:8px;border-radius:8px;border:0;padding:0;cursor:pointer;background:var(--ink-3);opacity:.4;transition:width .4s,opacity .4s,background .4s}
-.dots button.on{width:26px;opacity:1;background:var(--accent)}
-@media (max-width:640px){.stage{height:420px}.cap{width:260px;height:380px;padding:18px}}
 
 /* ---------- Experience (stacking cards) ---------- */
 .stack{display:flex;flex-direction:column;gap:28px;padding-bottom:40px}
@@ -382,10 +346,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 .join{background:#FFF3E2;color:#1E120A;text-shadow:none}
 .join span{background:#1E120A}
 .join svg{color:#FFF3E2}
-.flow-foot,footer{color:rgba(255,246,234,.92);text-shadow:0 1px 10px rgba(0,0,0,.7)}
+footer{color:rgba(255,246,234,.92);text-shadow:0 1px 10px rgba(0,0,0,.7)}
 footer .wrap{border-color:rgba(255,246,234,.25)}
-.dots button{background:#FFF3E2;opacity:.6}
-.dots button.on{background:#FF8A4A}
 .veil{background:rgba(10,14,18,.38)}
 .name,.connect .big,.sec-head h2{text-shadow:0 2px 30px rgba(0,0,0,.45)}
 #contact{scroll-margin-top:0}
@@ -396,8 +358,6 @@ footer .wrap{border-color:rgba(255,246,234,.25)}
 .folder .front{flex:1;width:100%;margin-top:34px}
 .folder .paper{padding-top:7px}
 body.locked{overflow:hidden}
-.dots button{position:relative}
-.dots button::after{content:"";position:absolute;inset:-14px -3px}
 .metric .mono,.folder .paper .mono{font-size:12px}
 @media (max-width:640px){
   .links{gap:0}
@@ -459,6 +419,39 @@ body.locked{overflow:hidden}
   .side .join span{width:36px;height:36px}
   .side .cv{padding:0 14px;min-height:44px}
 }
+
+/* ---------- About ---------- */
+.about{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(22px,3.4vw,56px);align-items:center;padding:clamp(24px,3.4vw,48px)}
+.story{display:grid;gap:.9em;color:var(--ink-2);font-size:clamp(16px,1.4vw,19px);line-height:1.55;text-wrap:pretty}
+.story .lead{color:var(--ink);font:500 clamp(24px,2.7vw,38px)/1.18 "Geist","Instrument Sans",system-ui,sans-serif;letter-spacing:-.03em;text-wrap:balance}
+.story b{color:var(--ink);font-weight:600}
+.off h3{font:600 15px/1.2 "Instrument Sans",system-ui,sans-serif;color:var(--ink-2);margin-bottom:12px}
+.bub{list-style:none;margin:0;padding:0;position:relative;width:360px;height:324px}
+.bub li{position:absolute;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;color:#fff;
+  background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:0 14px 26px -14px var(--c2);animation:bob 6s ease-in-out infinite alternate}
+.bub b{font-weight:600;font-size:14px;line-height:1.15}
+.bub span{font-size:12px;line-height:1.25;max-width:124px}
+.bub .b2 span{max-width:86px}.bub .b5 span{max-width:70px}.bub .b5{gap:3px}.bub .b4 span{max-width:112px}
+.bub svg{width:28px;height:28px}
+.bub .b5 svg{width:24px;height:24px}
+.bub .b1{--c1:#C2470C;--c2:#A8380A;width:178px;height:178px;left:0;top:0}
+.bub .b1 b{font-size:21px;letter-spacing:-.02em}.bub .b1 svg{width:44px;height:44px}
+.bub .b2{--c1:#137A58;--c2:#0D6147;width:124px;height:124px;left:177px;top:66px;animation-delay:-2s}
+.bub .b3{--c1:#2A5FCB;--c2:#234AA6;width:100px;height:100px;left:146px;top:192px;animation-delay:-4s}
+.bub .b3 svg{width:26px;height:26px}
+.bub .b4{--c1:#6A48C8;--c2:#5236A6;width:144px;height:144px;left:2px;top:178px;animation-delay:-5s}
+.bub .b5{--c1:#A3315F;--c2:#84244B;width:114px;height:114px;left:246px;top:190px;animation-delay:-3s}
+@keyframes bob{to{transform:translateY(-6px)}}
+@media (max-width:720px){.about{grid-template-columns:minmax(0,1fr);gap:26px;padding:22px}.bub{margin-inline:auto;width:302px;height:408px}.bub .b5{left:127px;top:291px}}
+@media (max-width:384px){.bub{zoom:.94}}
+
+/* ---------- Switching title ---------- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.side .role{font-size:clamp(21px,1.75vw,27px);letter-spacing:-.02em;white-space:nowrap}
+.sw-box{display:inline-grid;overflow:hidden;vertical-align:bottom;color:#FFB066;transition:width .55s cubic-bezier(.2,.8,.2,1)}
+.sw-box i{grid-area:1/1;justify-self:start;font-style:normal;opacity:0;transform:translateY(105%)}
+.sw-box i.on{opacity:1;transform:none;transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .35s}
+.sw-box i.out{transform:translateY(-105%);transition:transform .45s cubic-bezier(.5,0,.8,.4),opacity .35s}
 
 /* ---------- Opening animation ---------- */
 .intro .name,.intro .side,.intro .metrics{opacity:0}
@@ -541,7 +534,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash){
 <nav class="nav" aria-label="Primary">
   <div class="links" id="links">
     <span class="pill-ind" id="pill"></span>
-    <a href="#capabilities">Capabilities</a>
+    
+    <a href="#about">About</a>
     <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#toolkit">Toolkit</a>
@@ -558,8 +552,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash){
         <h1 class="name" aria-label="Akash Raut"><span class="w">Akash</span><span class="w">Raut</span></h1>
         <div class="side">
           <img class="me" src="akash.jpg" width="150" height="150" alt="Portrait of Akash Raut">
-          <p class="role">Data engineer and analyst in Vancouver</p>
-          <p class="lede">I build the pipelines data travels through, and the dashboards people actually open. Statistics by training, automation by habit.</p>
+          <p class="role"><span class="vh">Data, Business and Finance Analyst</span><span class="sw" aria-hidden="true"><span class="sw-box"><i class="on">Data</i><i>Business</i><i>Finance</i></span> Analyst</span></p>
+          <p class="lede">I turn messy data into answers people can use.</p>
           <div class="cta"><a class="join" href="#experience">See the work<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
           <a class="cv" href="Akash_Raut_Resume.pdf" download>Download résumé</a></div>
         </div>
@@ -576,23 +570,32 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash){
     </div>
   </div>
 
-  <!-- ================= CAPABILITIES ================= -->
-  <section id="capabilities" class="sec">
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="sec">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>Capabilities</h2>
-        <div class="flow-ctrl">
-          <button class="round glass" id="prev" aria-label="Previous capability"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
-          <button class="round glass" id="next" aria-label="Next capability"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="sec-head"><h2>About me</h2></div>
+      <div class="glass sheen about">
+        <div class="story">
+          <p class="lead">I studied <b>statistics at UBC</b>, and <span style="white-space:nowrap">co-op</span> is where it became real work.</p>
+          <p>I started in banking at Vancity, then worked in healthcare at BC Children’s, climate at Arca and quantum computing at <span style="white-space:nowrap">D-Wave</span>. After graduating, I joined Metrie as a finance analyst.</p>
+          <p>Each place had its own tools: Azure at Vancity, R at BC Children’s, Python at Arca, Power BI at <span style="white-space:nowrap">D-Wave</span> and AI at Metrie. I got used to <b>learning quickly</b>, and I found that I enjoy it. What has excited me most recently is <b>how AI is changing what an analyst can do</b>.</p>
+        </div>
+        <div class="off">
+          <h3>Outside work</h3>
+          <ul class="bub">
+            <li class="b1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" /><path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2-2.072-.356-2.775-3.369-1.5-4.5" /><circle cx="16" cy="7" r="5" /></svg><b>Singing</b><span>mixing languages and music styles</span></li>
+            <li class="b2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(45 12 12)"><path d="M12 1v6"/><path d="M9.2 8.6c0-1 .8-1.6 1.6-1.6h2.4c.8 0 1.6.6 1.6 1.6V20c0 1.2-1.2 2-2.8 2s-2.8-.8-2.8-2z"/></g><circle cx="18.6" cy="17.6" r="2.4"/></svg><b>Cricket</b><span>playing and watching</span></li>
+            <li class="b3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12.0 8.4 L15.4 10.9 L14.1 14.9 L9.9 14.9 L8.6 10.9Z"/><path d="M12.0 8.4 L12.0 3.0M15.4 10.9 L20.6 9.2M14.1 14.9 L17.3 19.3M9.9 14.9 L6.7 19.3M8.6 10.9 L3.4 9.2"/></svg><b>Football</b><span>playing</span></li>
+            <li class="b4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z" /></svg><b>Puzzle games</b><span>escape rooms, solving cases, finding clues</span></li>
+            <li class="b5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg><b>Reading</b><span>fantasy and mystery</span></li>
+          </ul>
         </div>
       </div>
-      <div class="stage" id="stage" tabindex="0" aria-roledescription="carousel" aria-label="Capabilities. Use arrow keys to browse."></div>
-      <div class="flow-foot"><span></span><div class="dots" id="dots"></div><span class="mono" id="capCount">01 / 07</span></div>
     </div>
   </section>
 
   <!-- ================= EXPERIENCE ================= -->
-  <section id="experience" class="sec" style="padding-top:0">
+  <section id="experience" class="sec" style="padding-top:clamp(20px,3vw,40px)">
     <div class="wrap">
       <div class="sec-head">
         <h2>Experience</h2>
@@ -676,17 +679,6 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash){
     </div>
   </section>
 
-  <!-- ================= EDUCATION ================= -->
-  <section id="education" class="sec" style="padding-top:clamp(30px,5vw,60px)">
-    <div class="wrap">
-      <div class="sec-head"><h2>Education</h2></div>
-      <div class="edu">
-        <div class="glass sheen"><span class="logo brand full"><img src="logos/ubc.png" alt="UBC logo"></span><span class="mono">Sep 2020 – Dec 2025</span><h3>Bachelor of Science in Statistics</h3><p>The University of British Columbia, Vancouver</p><p>Science Co-operative Education Program</p></div>
-        <div class="glass sheen"><span class="mono">Certifications</span><div class="certs"><a class="cert" href="https://www.coursera.org/account/accomplishments/specialization/A2V8755ITHXX" target="_blank" rel="noreferrer"><span class="logo brand"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#29B5E8"><path d="M24 3.459c0 .646-.418 1.18-1.141 1.18-.723 0-1.142-.534-1.142-1.18 0-.647.419-1.18 1.142-1.18.723 0 1.141.533 1.141 1.18zm-.228 0c0-.533-.38-.951-.913-.951s-.913.38-.913.95c0 .533.38.952.913.952.57 0 .913-.419.913-.951zm-1.37-.533h.495c.266 0 .456.152.456.38 0 .153-.076.229-.19.305l.19.266v.038h-.266l-.19-.266h-.229v.266h-.266zm.495.228h-.229v.267h.229c.114 0 .152-.038.152-.114.038-.077-.038-.153-.152-.153zM7.602 12.4c.038-.151.076-.304.076-.456 0-.114-.038-.228-.038-.342-.114-.343-.304-.647-.646-.838l-4.87-2.777c-.685-.38-1.56-.152-1.94.533-.381.685-.153 1.56.532 1.94l2.701 1.56-2.701 1.56c-.685.38-.913 1.256-.533 1.94.38.685 1.256.914 1.94.533l4.832-2.777c.343-.267.571-.533.647-.876zm1.332 2.626c-.266-.038-.57.038-.837.19l-4.832 2.777c-.685.38-.913 1.256-.532 1.94.38.686 1.255.914 1.94.533l2.701-1.56v3.12c0 .8.647 1.408 1.446 1.408.799 0 1.407-.647 1.407-1.408v-5.592c0-.761-.57-1.37-1.293-1.408zm4.946-6.088c.266.038.57-.038.837-.19l4.832-2.777c.685-.38.913-1.256.532-1.94-.38-.686-1.255-.914-1.94-.533l-2.701 1.56V1.975c0-.799-.647-1.408-1.446-1.408-.799 0-1.446.609-1.446 1.408V7.53c0 .76.609 1.37 1.332 1.407zM3.265 5.97l4.832 2.777c.266.152.533.19.837.19.723-.038 1.331-.684 1.331-1.407V1.975c0-.799-.646-1.408-1.407-1.408-.799 0-1.446.647-1.446 1.408v3.12l-2.701-1.56c-.685-.38-1.56-.152-1.94.533-.419.646-.19 1.521.494 1.902zm9.093 6.011a.412.412 0 00-.114-.266l-.57-.571a.346.346 0 00-.267-.114.412.412 0 00-.266.114l-.571.57a.411.411 0 00-.114.267c0 .076.038.19.114.267l.57.57a.345.345 0 00.267.114c.076 0 .19-.038.266-.114l.571-.57a.412.412 0 00.114-.267zm1.598.533L11.94 14.53c-.039.038-.153.114-.229.114h-.608a.411.411 0 01-.267-.114L8.82 12.514a.408.408 0 01-.076-.229v-.608c0-.076.038-.19.114-.267l2.016-2.016a.41.41 0 01.267-.114h.608a.41.41 0 01.267.114l2.016 2.016a.347.347 0 01.114.267v.608c-.076.077-.114.19-.19.229zm5.593 5.44l-4.832-2.777c-.266-.152-.57-.19-.837-.152-.723.038-1.332.684-1.332 1.408v5.554c0 .8.647 1.408 1.408 1.408.799 0 1.446-.647 1.446-1.408v-3.12l2.7 1.56c.686.38 1.561.152 1.941-.533.419-.646.19-1.521-.494-1.94zm2.549-7.533l-2.701 1.56 2.7 1.56c.686.38.914 1.256.533 1.94-.38.685-1.255.913-1.94.533l-4.832-2.778a1.644 1.644 0 01-.647-.798c-.037-.153-.076-.305-.076-.457 0-.114.039-.228.039-.342.114-.343.342-.647.646-.837l4.832-2.778c.685-.38 1.56-.152 1.94.533.457.609.19 1.484-.494 1.864"/></svg></span><span class="ct"><b>Snowflake Data Engineering</b><span>Snowflake · Jan 2026</span></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="cert" href="https://credentials.getdbt.com/d0074678-1289-4003-b522-0daee44483be" target="_blank" rel="noreferrer"><span class="logo brand"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#FF694B"><path d="M17.9004 9.3763a8.1488 8.1488 0 0 0-3.0421-3.1206l1.7708.8385a10.2874 10.2874 0 0 1 3.74 3.0007l3.234-5.9295a2.8546 2.8546 0 0 0-.0611-2.9604C22.7566.0371 21.2112-.3409 19.9754.3327l-5.8749 3.2101a4.3612 4.3612 0 0 1-4.1761 0L4.1769.408a2.8545 2.8545 0 0 0-2.9592.0632c-1.1673.7853-1.5452 2.33-.8723 3.5655L3.55 9.9106a4.3612 4.3612 0 0 1 0 4.1772l-3.1272 5.743a2.86 2.86 0 0 0 .085 2.9974c.794 1.1438 2.3225 1.5054 3.5448.8385l6.0581-3.3049a10.2877 10.2877 0 0 1-3.0051-3.7454l-.8374-1.7708a8.148 8.148 0 0 0 3.1206 3.0421l10.5832 5.779c1.2213.666 2.7481.3055 3.5426-.8363a2.8699 2.8699 0 0 0 .0796-3.0018L17.9004 9.3763zm3.3801-7.7351c.6022 0 1.0904.4882 1.0904 1.0904s-.4882 1.0904-1.0904 1.0904-1.0904-.4882-1.0904-1.0904.4882-1.0904 1.0904-1.0904zM2.7442 3.822c-.6022 0-1.0904-.4882-1.0904-1.0904s.4882-1.0904 1.0904-1.0904 1.0904.4882 1.0904 1.0904S3.3464 3.822 2.7442 3.822zm0 18.5363c-.6022 0-1.0904-.4882-1.0904-1.0904 0-.6022.4882-1.0904 1.0904-1.0904s1.0904.4882 1.0904 1.0904c0 .6022-.4882 1.0904-1.0904 1.0904zm10.3585-11.4489c-1.2008-.0035-2.177.9672-2.1805 2.1679a2.1738 2.1738 0 0 0 .7052 1.6091c-1.4872-.2091-2.5234-1.5843-2.3142-3.0716.2091-1.4872 1.5843-2.5234 3.0716-2.3142a2.7194 2.7194 0 0 1 2.3142 2.3142 2.1623 2.1623 0 0 0-1.5963-.7054zm8.1778 11.4489c-.6022 0-1.0904-.4882-1.0904-1.0904 0-.6022.4882-1.0904 1.0904-1.0904s1.0904.4882 1.0904 1.0904c0 .6022-.4882 1.0904-1.0904 1.0904z"/></svg></span><span class="ct"><b>dbt Fundamentals</b><span>dbt Labs · Dec 2026</span></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="cert" href="https://www.coursera.org/account/accomplishments/verify/CIV610CPH87I" target="_blank" rel="noreferrer"><span class="logo brand"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#000"><path fill="#F25022" d="M0 0h11.4v11.4H0z"/><path fill="#7FBA00" d="M12.6 0H24v11.4H12.6z"/><path fill="#00A4EF" d="M0 12.6h11.4V24H0z"/><path fill="#FFB900" d="M12.6 12.6H24V24H12.6z"/></svg></span><span class="ct"><b>Extract, Transform and Load Data in Power BI</b><span>Microsoft · May 2026</span></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="cert" href="https://www.coursera.org/account/accomplishments/verify/898NNC9E1N8H" target="_blank" rel="noreferrer"><span class="logo brand"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#0F62FE"><path d="M23.544 15.993c.038 0 .06-.017.06-.053v-.036c0-.035-.022-.052-.06-.052h-.09v.14zm-.09.262h-.121v-.498h.225c.112 0 .169.066.169.157 0 .079-.036.129-.09.15l.111.19h-.133l-.092-.17h-.07zm.434-.222v-.062c0-.2-.157-.357-.363-.357a.355.355 0 00-.363.357v.062c0 .2.156.358.363.358a.355.355 0 00.363-.358zm-.838-.03c0-.28.212-.492.475-.492.264 0 .475.213.475.491 0 .279-.211.491-.475.491a.477.477 0 01-.475-.49zM16.21 8.13l-.216-.624h-3.56v.624zm.413 1.19l-.216-.623h-3.973v.624zm2.65 7.147h3.107v-.624h-3.108zm0-1.192h3.107v-.623h-3.108zm0-1.19h1.864v-.624h-1.865zm0-1.191h1.864v-.624h-1.865zm0-1.191h1.864v-.624h-3.555l-.175.504-.175-.504h-3.555v.624h1.865v-.574l.2.574h3.33l.2-.574zm1.864-1.815h-3.142l-.217.624h3.359zm-7.46 3.006h1.865v-.624h-1.865zm0 1.19h1.865v-.623h-1.865zm-1.243 1.191h3.108v-.623h-3.108zm0 1.192h3.108v-.624h-3.108zm6.386-8.961l-.216.624h3.776v-.624zm-.629 1.815h4.19v-.624h-3.974zm-4.514 1.19h3.359l-.216-.623h-3.143zm2.482 2.383h2.496l.218-.624h-2.932zm.417 1.19h1.662l.218-.623h-2.098zm.416 1.191h.83l.218-.623h-1.266zm.414 1.192l.217-.624h-.432zm-12.433-.006l4.578.006c.622 0 1.18-.237 1.602-.624h-6.18zm4.86-3v.624h2.092c0-.216-.03-.425-.083-.624zm-3.616.624h1.865v-.624H6.217zm3.617-3.573h2.008c.053-.199.083-.408.083-.624H9.834zm-3.617 0h1.865v-.624H6.217zM9.55 7.507H4.973v.624h6.18a2.36 2.36 0 00-1.602-.624zm2.056 1.191H4.973v.624h6.884a2.382 2.382 0 00-.25-.624zm-5.39 2.382v.624h4.87c.207-.176.382-.387.519-.624zm4.87 1.191h-4.87v.624h5.389a2.39 2.39 0 00-.519-.624zm-6.114 3.006h6.634c.11-.193.196-.402.25-.624H4.973zM0 8.13h4.352v-.624H0zm0 1.191h4.352v-.624H0zm1.243 1.191h1.865v-.624H1.243zm0 1.191h1.865v-.624H1.243zm0 1.19h1.865v-.623H1.243zm0 1.192h1.865v-.624H1.243zM0 15.276h4.352v-.623H0zm0 1.192h4.352v-.624H0Z"/></svg></span><span class="ct"><b>Databases and SQL for Data Science with Python</b><span>IBM · Jul 2025</span></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div>
-      </div>
-    </div>
-  </section>
-
   <!-- ================= TOOLKIT ================= -->
   <section id="toolkit" class="sec" style="padding-top:clamp(30px,5vw,60px)">
     <div class="wrap">
@@ -702,6 +694,17 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash){
         <div class="glass sheen rise"><h3>Cloud &amp; data</h3><ul><li>Azure Data Factory</li><li>Azure Databricks</li><li>Azure DevOps, Blob</li><li>Snowflake, dbt</li><li>SSMS, Semarchy MDM</li></ul></div>
         <div class="glass sheen rise"><h3>BI &amp; automation</h3><ul><li>Power BI, Tableau</li><li>Power Automate, Copilot</li><li>Power Apps</li><li>Salesforce, NetSuite</li><li>Excel, Jira, Confluence</li></ul></div>
         <div class="glass sheen rise"><h3>Analytics &amp; ML</h3><ul><li>Regression, Lasso</li><li>Time series analysis</li><li>A/B &amp; hypothesis testing</li><li>Random forests, KNN</li><li>Clustering, PCA</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education" class="sec" style="padding-top:clamp(30px,5vw,60px)">
+    <div class="wrap">
+      <div class="sec-head"><h2>Education</h2></div>
+      <div class="edu">
+        <div class="glass sheen"><span class="logo brand full"><img src="logos/ubc.png" alt="UBC logo"></span><span class="mono">Sep 2020 – Dec 2025</span><h3>Bachelor of Science in Statistics</h3><p>The University of British Columbia, Vancouver</p><p>Science Co-operative Education Program</p></div>
+        <div class="glass sheen"><span class="mono">Certifications</span><div class="certs"><a class="cert" href="https://www.coursera.org/account/accomplishments/specialization/A2V8755ITHXX" target="_blank" rel="noreferrer"><span class="logo brand"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#29B5E8"><path d="M24 3.459c0 .646-.418 1.18-1.141 1.18-.723 0-1.142-.534-1.142-1.18 0-.647.419-1.18 1.142-1.18.723 0 1.141.533 1.141 1.18zm-.228 0c0-.533-.38-.951-.913-.951s-.913.38-.913.95c0 .533.38.952.913.952.57 0 .913-.419.913-.951zm-1.37-.533h.495c.266 0 .456.152.456.38 0 .153-.076.229-.19.305l.19.266v.038h-.266l-.19-.266h-.229v.266h-.266zm.495.228h-.229v.267h.229c.114 0 .152-.038.152-.114.038-.077-.038-.153-.152-.153zM7.602 12.4c.038-.151.076-.304.076-.456 0-.114-.038-.228-.038-.342-.114-.343-.304-.647-.646-.838l-4.87-2.777c-.685-.38-1.56-.152-1.94.533-.381.685-.153 1.56.532 1.94l2.701 1.56-2.701 1.56c-.685.38-.913 1.256-.533 1.94.38.685 1.256.914 1.94.533l4.832-2.777c.343-.267.571-.533.647-.876zm1.332 2.626c-.266-.038-.57.038-.837.19l-4.832 2.777c-.685.38-.913 1.256-.532 1.94.38.686 1.255.914 1.94.533l2.701-1.56v3.12c0 .8.647 1.408 1.446 1.408.799 0 1.407-.647 1.407-1.408v-5.592c0-.761-.57-1.37-1.293-1.408zm4.946-6.088c.266.038.57-.038.837-.19l4.832-2.777c.685-.38.913-1.256.532-1.94-.38-.686-1.255-.914-1.94-.533l-2.701 1.56V1.975c0-.799-.647-1.408-1.446-1.408-.799 0-1.446.609-1.446 1.408V7.53c0 .76.609 1.37 1.332 1.407zM3.265 5.97l4.832 2.777c.266.152.533.19.837.19.723-.038 1.331-.684 1.331-1.407V1.975c0-.799-.646-1.408-1.407-1.408-.799 0-1.446.647-1.446 1.408v3.12l-2.701-1.56c-.685-.38-1.56-.152-1.94.533-.419.646-.19 1.521.494 1.902zm9.093 6.011a.412.412 0 00-.114-.266l-.57-.571a.346.346 0 00-.267-.114.412.412 0 00-.266.114l-.571.57a.411.411 0 00-.114.267c0 .076.038.19.114.267l.57.57a.345.345 0 00.267.114c.076 0 .19-.038.266-.114l.571-.57a.412.412 0 00.114-.267zm1.598.533L11.94 14.53c-.039.038-.153.114-.229.114h-.608a.411.411 0 01-.267-.114L8.82 12.514a.408.408 0 01-.076-.229v-.608c0-.076.038-.19.114-.267l2.016-2.016a.41.41 0 01.267-.114h.608a.41.41 0 01.267.114l2.016 2.016a.347.347 0 01.114.267v.608c-.076.077-.114.19-.19.229zm5.593 5.44l-4.832-2.777c-.266-.152-.57-.19-.837-.152-.723.038-1.332.684-1.332 1.408v5.554c0 .8.647 1.408 1.408 1.408.799 0 1.446-.647 1.446-1.408v-3.12l2.7 1.56c.686.38 1.561.152 1.941-.533.419-.646.19-1.521-.494-1.94zm2.549-7.533l-2.701 1.56 2.7 1.56c.686.38.914 1.256.533 1.94-.38.685-1.255.913-1.94.533l-4.832-2.778a1.644 1.644 0 01-.647-.798c-.037-.153-.076-.305-.076-.457 0-.114.039-.228.039-.342.114-.343.342-.647.646-.837l4.832-2.778c.685-.38 1.56-.152 1.94.533.457.609.19 1.484-.494 1.864"/></svg></span><span class="ct"><b>Snowflake Data Engineering</b><span>Snowflake · Jan 2026</span></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="cert" href="https://credentials.getdbt.com/d0074678-1289-4003-b522-0daee44483be" target="_blank" rel="noreferrer"><span class="logo brand"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#FF694B"><path d="M17.9004 9.3763a8.1488 8.1488 0 0 0-3.0421-3.1206l1.7708.8385a10.2874 10.2874 0 0 1 3.74 3.0007l3.234-5.9295a2.8546 2.8546 0 0 0-.0611-2.9604C22.7566.0371 21.2112-.3409 19.9754.3327l-5.8749 3.2101a4.3612 4.3612 0 0 1-4.1761 0L4.1769.408a2.8545 2.8545 0 0 0-2.9592.0632c-1.1673.7853-1.5452 2.33-.8723 3.5655L3.55 9.9106a4.3612 4.3612 0 0 1 0 4.1772l-3.1272 5.743a2.86 2.86 0 0 0 .085 2.9974c.794 1.1438 2.3225 1.5054 3.5448.8385l6.0581-3.3049a10.2877 10.2877 0 0 1-3.0051-3.7454l-.8374-1.7708a8.148 8.148 0 0 0 3.1206 3.0421l10.5832 5.779c1.2213.666 2.7481.3055 3.5426-.8363a2.8699 2.8699 0 0 0 .0796-3.0018L17.9004 9.3763zm3.3801-7.7351c.6022 0 1.0904.4882 1.0904 1.0904s-.4882 1.0904-1.0904 1.0904-1.0904-.4882-1.0904-1.0904.4882-1.0904 1.0904-1.0904zM2.7442 3.822c-.6022 0-1.0904-.4882-1.0904-1.0904s.4882-1.0904 1.0904-1.0904 1.0904.4882 1.0904 1.0904S3.3464 3.822 2.7442 3.822zm0 18.5363c-.6022 0-1.0904-.4882-1.0904-1.0904 0-.6022.4882-1.0904 1.0904-1.0904s1.0904.4882 1.0904 1.0904c0 .6022-.4882 1.0904-1.0904 1.0904zm10.3585-11.4489c-1.2008-.0035-2.177.9672-2.1805 2.1679a2.1738 2.1738 0 0 0 .7052 1.6091c-1.4872-.2091-2.5234-1.5843-2.3142-3.0716.2091-1.4872 1.5843-2.5234 3.0716-2.3142a2.7194 2.7194 0 0 1 2.3142 2.3142 2.1623 2.1623 0 0 0-1.5963-.7054zm8.1778 11.4489c-.6022 0-1.0904-.4882-1.0904-1.0904 0-.6022.4882-1.0904 1.0904-1.0904s1.0904.4882 1.0904 1.0904c0 .6022-.4882 1.0904-1.0904 1.0904z"/></svg></span><span class="ct"><b>dbt Fundamentals</b><span>dbt Labs · Dec 2026</span></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="cert" href="https://www.coursera.org/account/accomplishments/verify/CIV610CPH87I" target="_blank" rel="noreferrer"><span class="logo brand"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#000"><path fill="#F25022" d="M0 0h11.4v11.4H0z"/><path fill="#7FBA00" d="M12.6 0H24v11.4H12.6z"/><path fill="#00A4EF" d="M0 12.6h11.4V24H0z"/><path fill="#FFB900" d="M12.6 12.6H24V24H12.6z"/></svg></span><span class="ct"><b>Extract, Transform and Load Data in Power BI</b><span>Microsoft · May 2026</span></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="cert" href="https://www.coursera.org/account/accomplishments/verify/898NNC9E1N8H" target="_blank" rel="noreferrer"><span class="logo brand"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#0F62FE"><path d="M23.544 15.993c.038 0 .06-.017.06-.053v-.036c0-.035-.022-.052-.06-.052h-.09v.14zm-.09.262h-.121v-.498h.225c.112 0 .169.066.169.157 0 .079-.036.129-.09.15l.111.19h-.133l-.092-.17h-.07zm.434-.222v-.062c0-.2-.157-.357-.363-.357a.355.355 0 00-.363.357v.062c0 .2.156.358.363.358a.355.355 0 00.363-.358zm-.838-.03c0-.28.212-.492.475-.492.264 0 .475.213.475.491 0 .279-.211.491-.475.491a.477.477 0 01-.475-.49zM16.21 8.13l-.216-.624h-3.56v.624zm.413 1.19l-.216-.623h-3.973v.624zm2.65 7.147h3.107v-.624h-3.108zm0-1.192h3.107v-.623h-3.108zm0-1.19h1.864v-.624h-1.865zm0-1.191h1.864v-.624h-1.865zm0-1.191h1.864v-.624h-3.555l-.175.504-.175-.504h-3.555v.624h1.865v-.574l.2.574h3.33l.2-.574zm1.864-1.815h-3.142l-.217.624h3.359zm-7.46 3.006h1.865v-.624h-1.865zm0 1.19h1.865v-.623h-1.865zm-1.243 1.191h3.108v-.623h-3.108zm0 1.192h3.108v-.624h-3.108zm6.386-8.961l-.216.624h3.776v-.624zm-.629 1.815h4.19v-.624h-3.974zm-4.514 1.19h3.359l-.216-.623h-3.143zm2.482 2.383h2.496l.218-.624h-2.932zm.417 1.19h1.662l.218-.623h-2.098zm.416 1.191h.83l.218-.623h-1.266zm.414 1.192l.217-.624h-.432zm-12.433-.006l4.578.006c.622 0 1.18-.237 1.602-.624h-6.18zm4.86-3v.624h2.092c0-.216-.03-.425-.083-.624zm-3.616.624h1.865v-.624H6.217zm3.617-3.573h2.008c.053-.199.083-.408.083-.624H9.834zm-3.617 0h1.865v-.624H6.217zM9.55 7.507H4.973v.624h6.18a2.36 2.36 0 00-1.602-.624zm2.056 1.191H4.973v.624h6.884a2.382 2.382 0 00-.25-.624zm-5.39 2.382v.624h4.87c.207-.176.382-.387.519-.624zm4.87 1.191h-4.87v.624h5.389a2.39 2.39 0 00-.519-.624zm-6.114 3.006h6.634c.11-.193.196-.402.25-.624H4.973zM0 8.13h4.352v-.624H0zm0 1.191h4.352v-.624H0zm1.243 1.191h1.865v-.624H1.243zm0 1.191h1.865v-.624H1.243zm0 1.19h1.865v-.623H1.243zm0 1.192h1.865v-.624H1.243zM0 15.276h4.352v-.623H0zm0 1.192h4.352v-.624H0Z"/></svg></span><span class="ct"><b>Databases and SQL for Data Science with Python</b><span>IBM · Jul 2025</span></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div>
       </div>
     </div>
   </section>
@@ -878,8 +881,7 @@ if (!reduce){
   document.querySelectorAll('.sec-head h2, .connect .big').forEach(h => seen.observe(h));
 }
 let introOver; const introDone = new Promise(ok => { introOver = ok; });
-const reveal = () => { if (root.classList.contains('intro')){ root.classList.add('intro-done'); setTimeout(() => decode(roleEl), 200); } root.classList.remove('intro'); introOver(); };
-const roleEl = $('.side .role');
+const reveal = () => { if (root.classList.contains('intro')){ root.classList.add('intro-done'); } root.classList.remove('intro'); introOver(); };
 if (root.classList.contains('intro')){
   const wait = ms => new Promise(ok => setTimeout(ok, ms)), sky = new Image(); sky.src = 'sky.jpg';
   let skipped = false;
@@ -899,6 +901,22 @@ nameEl.addEventListener('click', () => {       // click the name to play it agai
   nameEl.style.transition = 'opacity .2s'; nameEl.style.opacity = 0;
   setTimeout(() => streamName(() => { nameEl.style.transition = ''; nameEl.style.opacity = ''; }), 200);
 });
+
+/* title: Data -> Business -> Finance Analyst; stops while off screen or in a hidden tab */
+{
+  const box = $('.sw-box'), words = [...box.children]; let at = 0, seen = true;
+  const fit = () => { box.style.width = Math.ceil(words[at].getBoundingClientRect().width) + 'px'; };
+  if (!reduce) introDone.then(() => {
+    document.fonts.ready.then(fit); addEventListener('resize', fit);
+    new IntersectionObserver(([en]) => { seen = en.isIntersecting; }).observe(box);
+    setInterval(() => {
+      if (!seen || document.hidden) return;
+      words.forEach(w => w.classList.remove('out'));
+      words[at].classList.replace('on','out'); at = (at+1) % words.length; words[at].classList.add('on'); fit();
+    }, 2400);
+  });
+  else { box.style.display = 'inline'; box.parentNode.style.whiteSpace = 'normal'; box.textContent = 'Data, Business & Finance'; }
+}
 
 /* count-up for metrics (final values are already in the HTML) */
 if (!reduce) introDone.then(() => {
@@ -925,72 +943,10 @@ function onScroll(){
   prog.style.transform = `scaleX(${max>0 ? y/max : 0})`;
   let cur = null;
   for (const a of links){ const sec = document.querySelector(a.getAttribute('href')); if (sec && sec.getBoundingClientRect().top < innerHeight*0.4) cur = a; }
+  if (max > 0 && y >= max - 4) cur = links.at(-1);   // the last section is short on tablets
   movePill(cur);
 }
 addEventListener('scroll', onScroll, {passive:true}); addEventListener('resize', onScroll); onScroll();
-
-/* ---------------- Capability coverflow ---------------- */
-const caps = [
-  {tag:'azure://etl', g:'ETL', t:'Data Engineering', l:'Pipelines that ingest, transform and deliver on schedule, with no manual pulls.', p:'20,000+ records/week to EDC', s:'Vancity', h1:'#FF7A2E', h2:'#E0336A'},
-  {tag:'flow://automate', g:'AI', t:'Process Automation', l:'Unstructured freight invoices in, checked cost by customer out, one AI step at a time.', p:'A first for the company', s:'Metrie', h1:'#F29A1F', h2:'#EE5A12'},
-  {tag:'bi://self-serve', g:'BI', t:'Dashboards & BI', l:'Self-serve reporting people open without having to ask an analyst first.', p:'Days → instant data retrieval', s:'D-Wave', h1:'#2D6FF0', h2:'#22B8E8'},
-  {tag:'stat://model', g:'β', t:'Statistics & ML', l:'Regression, time series and classification, and knowing which one the question needs.', p:'Lasso · KNN · random forests', s:'UBC Stats', h1:'#6A4CF0', h2:'#2D6FF0'},
-  {tag:'fpa://margin', g:'P&L', t:'Financial Analytics', l:'Freight cost allocated correctly between customers, so the company can see how profitable each one is.', p:'Customer profitability project', s:'Metrie', h1:'#12966B', h2:'#0E7C86'},
-  {tag:'sox://control', g:'100%', t:'Governance & Controls', l:'Supported SOX audits of change-control documentation.', p:'100% pass rate', s:'D-Wave', h1:'#1C2B4A', h2:'#44608F'},
-  {tag:'qpu://anneal', g:'Q', t:'Quantum ML', l:'A machine learning prototype that runs on D-Wave quantum-annealing solvers.', p:'Innovation Prize, hackathon', s:'D-Wave', h1:'#D6336C', h2:'#7A5CFF'}
-];
-const stage = $('#stage'), dotsEl = $('#dots'), capCount = $('#capCount');
-stage.innerHTML = caps.map((c,i) => `
-  <article class="cap glass" style="--h1:${c.h1};--h2:${c.h2}" data-i="${i}" aria-label="${c.t}">
-    <div class="cap-top mono"><span>${c.tag}</span><span>${String(i+1).padStart(2,'0')}</span></div>
-    <div class="glyph"><span>${c.g}</span></div>
-    <h3>${c.t}</h3><p class="line">${c.l}</p>
-    <div class="proof"><b>${c.p}</b><span class="mono">${c.s}</span></div>
-  </article>`).join('');
-dotsEl.innerHTML = caps.map((c,i)=>`<button aria-label="Show ${c.t}" data-i="${i}"></button>`).join('');
-const cards = [...stage.children], dots = [...dotsEl.children];
-let idx = 2, drag = 0;
-const spacing = () => Math.min(250, innerWidth*0.36);
-function layout(){
-  const sp = spacing();
-  cards.forEach((c,i) => {
-    const o = i - idx - drag, a = Math.abs(o);
-    const rot = Math.max(-55, Math.min(55, -o*32));
-    c.style.transform = `translateX(calc(-50% + ${o*sp}px)) translateZ(${-a*140}px) rotateY(${rot}deg)`;
-    c.style.zIndex = 100 - Math.round(a*10);
-    c.style.opacity = a > 3.3 ? 0 : Math.max(0, 1 - a*0.2);
-    c.style.pointerEvents = a > 3.3 ? 'none' : 'auto';
-    c.classList.toggle('active', Math.round(i - idx - drag) === 0);
-  });
-  dots.forEach((d,i) => d.classList.toggle('on', i === idx));
-  capCount.textContent = String(idx+1).padStart(2,'0') + ' / ' + String(caps.length).padStart(2,'0');
-}
-const go = i => { idx = Math.max(0, Math.min(caps.length-1, i)); layout(); };
-$('#prev').onclick = () => go(idx-1); $('#next').onclick = () => go(idx+1);
-dotsEl.addEventListener('click', e => { if (e.target.dataset.i) go(+e.target.dataset.i); });
-stage.addEventListener('keydown', e => { if (e.key==='ArrowLeft'){go(idx-1);e.preventDefault();} if (e.key==='ArrowRight'){go(idx+1);e.preventDefault();} });
-let sx0 = null, moved = false;
-stage.addEventListener('pointerdown', e => { sx0 = e.clientX; moved = false; stage.setPointerCapture(e.pointerId); });
-stage.addEventListener('pointermove', e => {
-  if (sx0 === null) return; const dx = e.clientX - sx0;
-  if (Math.abs(dx) > 4){ moved = true; stage.classList.add('dragging'); }
-  drag = Math.max(-idx - .4, Math.min(caps.length - 1 - idx + .4, -dx / spacing())); layout();
-});
-const end = e => {
-  if (sx0 === null) return; stage.classList.remove('dragging');
-  if (!moved){ const c = document.elementFromPoint(e.clientX, e.clientY)?.closest('.cap'); drag = 0; if (c) go(+c.dataset.i); else layout(); }
-  else { const t = Math.round(idx + drag); drag = 0; go(t); }
-  sx0 = null;
-};
-stage.addEventListener('pointerup', end); stage.addEventListener('pointercancel', end);
-let wheelAcc = 0, wheelT;
-stage.addEventListener('wheel', e => {
-  if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
-  e.preventDefault(); wheelAcc += e.deltaX; clearTimeout(wheelT);
-  if (Math.abs(wheelAcc) > 60){ go(idx + Math.sign(wheelAcc)); wheelAcc = 0; }
-  wheelT = setTimeout(()=>wheelAcc=0, 200);
-}, {passive:false});
-addEventListener('resize', layout); layout();
 
 /* ---------------- Mini visualizations for project files ---------------- */
 function rng(seed){ return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
