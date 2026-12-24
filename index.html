@@ -453,6 +453,43 @@ body.locked{overflow:hidden}
   .metric p{font-size:13px;margin-top:8px}
   .metric b{font-size:26px}
 }
+/* project images, results and links */
+.folder .shot{aspect-ratio:5/3;border-radius:14px;background:#fff;overflow:hidden;padding:8px}
+.folder .shot img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.folder:hover .shot img{transform:scale(1.03)}
+.folder .front > .tags{display:flex;margin-top:4px}
+.folder .meta{gap:12px;align-items:flex-end}
+.folder .meta b{color:var(--ink);font-weight:600}
+.folder .meta .open{flex:none}
+.more{border-radius:22px;margin:60px 6px 6px;padding:24px;display:flex;flex-direction:column;gap:10px;color:var(--ink);text-decoration:none;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.more[hidden]{display:none}
+.more:hover{transform:translateY(-4px)}
+.more .ttl{font:600 24px/1.15 "Geist","Instrument Sans",system-ui,sans-serif;letter-spacing:-.03em}
+.more .sum{font-size:15px;color:var(--ink-2);line-height:1.45}
+.more .open{margin-top:auto;padding-top:16px;display:inline-flex;align-items:center;gap:6px}
+.more svg,.act svg{width:14px;height:14px}
+@media (max-width:600px){.more{margin-top:6px}}
+.sheet{width:min(860px,100%)}
+.sheet h3{margin-top:14px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.act{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--ink-3);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none}
+.act.main{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.big{margin:22px 0 0}
+.big div{background:#fff;border-radius:18px;padding:14px;aspect-ratio:5/3}
+.big img{width:100%;height:100%;object-fit:contain;display:block}
+.big figcaption{margin-top:10px;font-size:14px;color:var(--ink-2)}
+.thumbs{display:flex;gap:10px;margin-top:12px}
+.thumbs button{width:104px;height:66px;padding:5px;border-radius:12px;border:2px solid transparent;background:#fff;cursor:pointer;opacity:.7}
+.thumbs button[aria-pressed=true]{border-color:var(--h1);opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:contain;display:block}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px;padding-block:18px;border-block:1px solid var(--line)}
+.stats:empty{display:none}
+.stats b{display:block;font:600 clamp(20px,3.4vw,30px)/1.1 "Geist","Instrument Sans",system-ui,sans-serif;letter-spacing:-.04em}
+.stats span{display:block;margin-top:5px;font-size:13.5px;line-height:1.35;color:var(--ink-2)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:24px}
+.cols h4{margin:0;font:600 17px/1.2 "Geist","Instrument Sans",system-ui,sans-serif;letter-spacing:-.02em}
+.cols ul{margin-top:12px}
+@media (max-width:640px){.cols{grid-template-columns:1fr}}
 </style>
 <script>
 /* Hide the name before first paint so the background shows first. The timer is a safety net. */
@@ -663,11 +700,13 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash){
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
   <div class="sheet glass" id="sheet">
     <div class="sheet-top"><span class="mono" id="mCtx"></span><button class="close" id="mClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-    <div class="viz" id="mViz"></div>
     <h3 id="mTitle"></h3>
     <p class="sum" id="mSum"></p>
-    <ul id="mList"></ul>
     <div class="tags" id="mTags"></div>
+    <div class="acts" id="mActs"></div>
+    <div id="mMedia"></div>
+    <div class="stats" id="mStats"></div>
+    <div class="cols"><div><h4 id="mDidT"></h4><ul id="mList"></ul></div><div id="mFound"><h4 id="mFoundT"></h4><ul id="mFinds"></ul></div></div>
   </div>
 </div>
 
@@ -958,21 +997,43 @@ const allProjects = [
    b:['Combined quantum computing principles with standard ML techniques.','Built and demoed within a company-wide hackathon.','Awarded the Innovation Prize.'], k:['Python','D-Wave solvers','ML']},
   {cat:'industry', ctx:'BC Children’s · 2024', t:'CPOE Workflow Analysis', v:'time', h1:'#C2255C', s:'Time-series analysis of how Computerized Physician Order Entry changed ordering patterns and turnaround across hospital departments.',
    b:['10+ R script iterations covering cleaning, wrangling and time-series work.','Flagged test-ordering bottlenecks and anomalies.','Power BI and R dashboards for clinical researchers.'], k:['R','Time series','Power BI']},
-  {cat:'stats', ctx:'STAT 301', t:'Heart-Failure Mortality', v:'lasso', h1:'#E0336A', s:'Logistic regression with Lasso regularization on 13 clinical variables to predict mortality and find the risk factors that matter.',
-   b:['Encoded categorical variables and standardized features so Lasso could shrink irrelevant ones to zero.','Cross-validated to choose λ and test on unseen data.','Interpreted which clinical features stayed in the model.'], k:['R','Logistic Lasso','Cross-validation']},
-  {cat:'stats', ctx:'STAT 306', t:'Sleep Efficiency Prediction', v:'scatter', h1:'#6A4CF0', s:'Linear models for sleep efficiency, built with forward selection and compared on AIC and BIC.',
-   b:['Cleaned web-sourced data: missing values, duplicates, outliers.','Forward selection with AIC/BIC; cross-validation for robustness.','Fully documented, reproducible R workflow.'], k:['R','Forward selection','AIC / BIC']},
-  {cat:'stats', ctx:'STAT 201', t:'Wind Speed vs Forest Fires', v:'dist', h1:'#F2771F', s:'Does wind speed change how much forest burns? Hypothesis tests comparing burned area across two wind categories.',
-   b:['t-tests, confidence intervals and p-values.','Bootstrap distributions to check the result.','Cleaned and visualized web-sourced fire data in R.'], k:['R','Hypothesis testing','Bootstrap']},
-  {cat:'stats', ctx:'DSCI 100', t:'Wine Quality Classification', v:'knn', h1:'#9C2A5B', s:'K-nearest-neighbours classifier that predicts red wine quality from its physicochemical properties.',
-   b:['Train/test split and preprocessing in R.','Tuned K and evaluated accuracy.','Histograms and line plots to explain results.'], k:['R','KNN','Jupyter']},
-  {cat:'software', ctx:'CPSC 304', t:'Sports Tournament DBMS', v:'er', h1:'#2D6FF0', s:'A normalized relational database for running sports tournaments, with a Java GUI for querying it.',
-   b:['ER diagram with ISA relationships, weak entities and constraints.','Functional dependencies normalized to BCNF/3NF; DDL for every table.','JDBC-based GUI so end users can run queries.'], k:['SQL','Java','JDBC']},
-  {cat:'software', ctx:'CPSC 210', t:'To-Do List Application', v:'check', h1:'#12966B', s:'A Java Swing desktop app for creating and managing coursework tasks.',
-   b:['Add, edit, delete and complete tasks.','Task history, progress tracking, and save/load.','Swing GUI built for smooth everyday use.'], k:['Java','Swing','IntelliJ']}
+  {cat:'stats', ctx:'DSCI 100 · revisited 2026', t:'Red Wine Quality Classification', h1:'#9C2A5B', repo:'wine-quality-classification', report:'wine_quality_improved.ipynb',
+   s:'Predicts how a red wine will be rated from its lab measurements. I went back to a course project, found a data leak and built a better model.',
+   r:[['63.2%','test accuracy, random forest'],['49.4%','original method, same wines'],['240','duplicate rows found']],
+   img:[['wine-models','Four models compared with repeated 10-fold cross-validation.'],['wine-test','Predicted and actual ratings for the 318 test wines.'],['wine-importance','Alcohol matters most, and the first version left it out.']],
+   b:['Found exact duplicate rows that let the first model see test answers during training.','Removed them, then compared KNN, logistic regression and a random forest.','Scored the winner once on 318 wines it had never seen.'],
+   f:['Without the duplicates, the original method’s average accuracy fell from 58% to 48%.','The random forest beat the original method on all 20 random splits.','Top wines are still hard to spot: it finds 12 of the 41 rated 7.'], k:['R','tidyverse','caret','ranger','Jupyter']},
+  {cat:'stats', ctx:'STAT 301', t:'Heart Failure Mortality Prediction', h1:'#E0336A', repo:'heart-failure-prediction', report:'A4.ipynb', cover:'heart-cover',
+   s:'Finds which clinical measurements are linked to death in heart failure patients, and tests how well they predict it.',
+   r:[['78.7%','accuracy on 89 test patients'],['88.1%','of survivors identified'],['60.0%','of deaths identified']],
+   img:[['heart-boxplots','Measurements for patients who survived (0) and died (1).'],['heart-lasso','Cross-validation used to choose the lasso penalty.']],
+   b:['Explored the records of 299 patients with pair plots and boxplots.','Used a cross-validated lasso to drop unhelpful variables.','Fitted a logistic regression on 210 patients and tested it on the other 89.'],
+   f:['Five variables stayed in: age, ejection fraction, serum creatinine, serum sodium and follow-up time.','Always guessing “survived” would be right 66.3% of the time, so the model improves on that.','It still misses 12 of the 30 patients who died.'], k:['R','glmnet','caret','tidyverse','Jupyter']},
+  {cat:'stats', ctx:'STAT 201 · group of 4', t:'Wind Speed and Forest Fire Damage', h1:'#F2771F', team:true, repo:'forest-fire-wind-analysis', report:'src/Final.ipynb',
+   s:'Tests whether forest fires burn more land when it’s windier, using 517 fires in northeastern Portugal.',
+   r:[['517','fires analysed'],['p = 0.58','low wind vs high wind'],['0.4%','of variation explained by wind']],
+   img:[['fire-wind','My follow-up check: area burned against actual wind speed.'],['fire-bootstrap','Bootstrap differences between the groups, with the 95% confidence interval shaded.']],
+   b:['Split the fires at the median wind speed and log-transformed the area burned.','Compared the groups with a bootstrap interval, a permutation test and a t-test.','After the group project, I added my own check using actual wind speeds instead of two groups.'],
+   f:['No significant difference in area burned between low and high wind.','The follow-up agreed (p = 0.13).','Temperature and humidity weren’t controlled for, so this doesn’t show wind has no effect.'], k:['R','tidyverse','infer','Jupyter Book']},
+  {cat:'software', ctx:'CPSC 304 · team of 3', t:'Sports Tournament Database', h1:'#2D6FF0', team:true, repo:'sports-tournament-database',
+   s:'A relational database for hockey tournaments, with a Java desktop app for updating and querying it.',
+   r:[['14','linked tables'],['10','operations in the app'],['3','people on the team']],
+   img:[['hockey-schema','The 14 tables and how they connect. Grey tables link the others together.'],['hockey-menu','The app’s main menu.'],['hockey-query','A grouped query: the most wins by any team in each city (sample data).']],
+   b:['Designed tables for teams, players, coaches, referees, matches, tickets and spectators.','Normalized the design to BCNF/3NF.','Built a Java app that adds, updates and deletes teams and runs the queries.'],
+   f:['Filters teams, picks columns and finds the teams in a match.','Compares minimum and maximum stats with grouped and nested queries.','Finds spectators who have watched every match.'], fl:'What it can do', k:['Java','Swing','JDBC','Oracle SQL']},
+  {cat:'software', ctx:'CPSC 210', t:'To-Do List App', h1:'#12966B', repo:'todo-list-app',
+   s:'A desktop to-do list that helps students keep track of assignments and deadlines.',
+   r:[['18','JUnit tests'],['JSON','save and load'],['Java','Swing desktop app']],
+   img:[['todo-app','The app with sample tasks.'],['todo-uml','Class diagram of the design.']],
+   b:['Built the task list, the saving and loading, and the Swing window as separate parts.','Wrote 18 tests covering the list and the saved files.','Logged every change made to the list during a session.'],
+   f:['Add, view, remove and complete tasks.','See how many tasks are done and how many are left.','Save the list and load it again later.'], fl:'What it can do', k:['Java','Swing','JUnit 5','org.json']},
+  // No public repository yet. Remove hide:true to show it.
+  {hide:true, cat:'stats', ctx:'STAT 306', t:'Sleep Efficiency Prediction', v:'scatter', h1:'#6A4CF0', s:'Linear models for sleep efficiency, built with forward selection and compared on AIC and BIC.',
+   b:['Cleaned web-sourced data: missing values, duplicates, outliers.','Forward selection with AIC/BIC; cross-validation for robustness.','Fully documented, reproducible R workflow.'], k:['R','Forward selection','AIC / BIC']}
 ];
-const P = allProjects.filter(p => SHOW_WORK_PROJECTS || p.cat !== 'industry');
+const P = allProjects.filter(p => !p.hide && (SHOW_WORK_PROJECTS || p.cat !== 'industry'));
 const cats = [['all','All'],['industry','Industry'],['stats','Stats & ML'],['software','Software']].filter(([k]) => k === 'all' || P.some(p => p.cat === k));
+const GH = 'https://github.com/asraut29';
 const grid = $('#grid'), filters = $('#filters');
 filters.innerHTML = cats.map(([k,l],i)=>`<button data-k="${k}" class="${i?'':'on'}" aria-pressed="${!i}">${l}<span>${k==='all'?P.length:P.filter(p=>p.cat===k).length}</span></button>`).join('');
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>';
@@ -981,17 +1042,21 @@ grid.innerHTML = P.map((p,i)=>`
     <span class="tab mono"><i></i>${p.ctx}</span>
     <span class="paper" aria-hidden="true"><span class="mono">${p.t.toLowerCase().replace(/[^a-z0-9]+/g,'_')}</span><span class="bar" style="width:80%"></span><span class="bar" style="width:55%"></span><span class="bar" style="width:68%"></span></span>
     <span class="front glass sheen" style="display:flex">
-      <span class="viz">${viz(p.v, i*97+13)}</span>
+      ${p.img ? `<span class="shot"><img src="projects/${p.cover || p.img[0][0]}.png" loading="lazy" alt=""></span>` : `<span class="viz">${viz(p.v, i*97+13)}</span>`}
       <span class="ttl">${p.t}</span>
       <span class="sum">${p.s}</span>
-      <span class="meta mono"><span>${p.k.slice(0,2).join(' · ')}</span><span class="open">open ${arrow}</span></span>
+      <span class="tags">${p.k.slice(0,4).map(x=>`<span class="tag">${x}</span>`).join('')}</span>
+      <span class="meta mono"><span>${p.r ? `<b>${p.r[0][0]}</b> ${p.r[0][1]}` : ''}</span><span class="open">details ${arrow}</span></span>
     </span>
-  </button>`).join('');
+  </button>`).join('') + `
+  <a class="more glass sheen rise" href="${GH}?tab=repositories" target="_blank" rel="noopener">
+    <span class="ttl">More on GitHub</span><span class="sum">See the code behind these projects and anything new I’m working on.</span>
+    <span class="open mono">github.com/asraut29 ${arrow}</span></a>`;
 filters.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   [...filters.children].forEach(x => { x.classList.toggle('on', x===b); x.setAttribute('aria-pressed', x===b); });
   const k = b.dataset.k;
-  [...grid.children].forEach(f => f.hidden = !(k==='all' || f.dataset.cat===k));
+  [...grid.children].forEach(f => f.hidden = !(k==='all' || !f.dataset.cat || f.dataset.cat===k));
 });
 
 /* modal */
@@ -1000,11 +1065,24 @@ function openP(i){
   const p = P[i]; lastFocus = document.activeElement;
   $('#sheet').style.setProperty('--h1', p.h1);
   $('#mCtx').textContent = p.ctx; $('#mTitle').textContent = p.t; $('#mSum').textContent = p.s;
-  $('#mViz').innerHTML = viz(p.v, i*97+13);
-  $('#mList').innerHTML = p.b.map(x=>`<li>${x}</li>`).join('');
+  const li = a => (a || []).map(x=>`<li>${x}</li>`).join('');
+  $('#mList').innerHTML = li(p.b); $('#mFinds').innerHTML = li(p.f);
+  $('#mDidT').textContent = p.team ? 'What we did' : 'What I did'; $('#mFound').hidden = !p.f; $('#mFoundT').textContent = p.fl || (p.team ? 'What we found' : 'What I found');
   $('#mTags').innerHTML = p.k.map(x=>`<span class="tag">${x}</span>`).join('');
+  $('#mStats').innerHTML = (p.r || []).map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+  $('#mActs').innerHTML = p.repo ? `<a class="act main" href="${GH}/${p.repo}" target="_blank" rel="noopener">View on GitHub ${arrow}</a>` +
+    (p.report ? `<a class="act" href="${GH}/${p.repo}/blob/main/${p.report}" target="_blank" rel="noopener">Read the analysis ${arrow}</a>` : '') : '';
+  $('#mMedia').innerHTML = p.img ? `<figure class="big"><div><img alt=""></div><figcaption></figcaption></figure>
+    <div class="thumbs">${p.img.map(([f,c],n)=>`<button data-n="${n}" aria-label="Image ${n+1}: ${c}"><img src="projects/${f}.png" alt=""></button>`).join('')}</div>` : `<div class="viz">${viz(p.v, i*97+13)}</div>`;
+  if (p.img) pick(p, 0);
   modal.classList.add('open'); document.body.classList.add('locked');
   $('#sheet').scrollTop = 0; $('#mClose').focus();
+}
+function pick(p, n){
+  const [f,c] = p.img[n], im = $('#mMedia .big img');
+  im.src = `projects/${f}.png`; im.alt = c; $('#mMedia figcaption').textContent = c;
+  document.querySelectorAll('#mMedia .thumbs button').forEach((b,k) => b.setAttribute('aria-pressed', k === n));
+  $('#mMedia').onclick = e => { const b = e.target.closest('.thumbs button'); if (b) pick(p, +b.dataset.n); };
 }
 function closeP(){ modal.classList.remove('open'); document.body.classList.remove('locked'); lastFocus && lastFocus.focus(); }
 grid.addEventListener('click', e => { const f = e.target.closest('.folder'); if (f) openP(+f.dataset.i); });
@@ -1013,7 +1091,10 @@ modal.addEventListener('click', e => { if (e.target === modal) closeP(); });
 addEventListener('keydown', e => {
   if (!modal.classList.contains('open')) return;
   if (e.key === 'Escape') closeP();
-  if (e.key === 'Tab'){ e.preventDefault(); $('#mClose').focus(); }   // the close button is the only control
+  if (e.key === 'Tab'){                                   // keep Tab inside the open project
+    const f = [...$('#sheet').querySelectorAll('a,button')], i = f.indexOf(document.activeElement);
+    if (e.shiftKey ? i <= 0 : i === f.length - 1){ e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); }
+  }
 });
 
 /* ---------------- Résumé download ----------------
