@@ -305,8 +305,8 @@ section{scroll-margin-top:90px}
 @media (max-width:520px){.kit{grid-template-columns:1fr}}
 
 /* ---------- Connect (framed like the hero) ---------- */
-.connect{padding:10px;margin-top:clamp(40px,6vw,80px)}
-.cframe{min-height:92svh;display:flex;align-items:flex-end}
+.connect{padding:10px;margin-top:0}
+.cframe{display:flex;align-items:flex-end}
 .c-in{position:relative;width:100%;padding:clamp(20px,3vw,44px)}
 .connect .big{color:#FFFFFF;text-shadow:0 4px 40px rgba(120,48,10,.28);font:500 clamp(60px,11vw,190px)/.86 "Geist","Instrument Sans",system-ui,sans-serif;letter-spacing:-.065em;margin-bottom:clamp(26px,4vw,48px)}
 .lks{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -721,11 +721,10 @@ const vid = $('#heroVideo');
 vid.addEventListener('error', () => vid.remove());
 if (reduce) vid.remove();                  // no moving background for reduced motion
 const veil = $('#veil');
-const contactEl = $('#contact');
 function setVeil(){
   const v = innerHeight, clamp = x => Math.max(0, Math.min(1, x));
   const inn = clamp((scrollY - v*0.25) / (v*0.6));
-  const out = clamp((contactEl.getBoundingClientRect().top - v*0.2) / (v*0.6));
+  const out = clamp((root.scrollHeight - v - scrollY) / (v*0.45));   // clear again at the end of the page
   veil.style.opacity = Math.min(inn, out);
 }
 addEventListener('scroll', setVeil, {passive:true}); addEventListener('resize', setVeil); setVeil();
